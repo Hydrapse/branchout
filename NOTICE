@@ -1,0 +1,11 @@
+Branchout
+Copyright 2026 Branchout contributors
+
+This project uses SPROUT (Apache License 2.0) through its public and internal APIs.
+Upstream notice for SPROUT:
+Sprout
+Copyright 2026 Mengyang Liu
+
+SPROUT, Requests, Claude Agent SDK and Codex are installed separately. Their
+names identify integrations and do not imply endorsement. Dependency licenses
+and provider terms apply independently.

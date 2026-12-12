@@ -1,0 +1,88 @@
+{
+  "model": "deterministic loopback SSE fixture",
+  "filesystem": "directory, full copy fallback",
+  "batches": [
+    {
+      "agent": "claude",
+      "child_requests": 96,
+      "children": 32,
+      "control_passed": 0,
+      "control_total": 16,
+      "distinct_sessions": 33,
+      "hinted_passed": 16,
+      "hinted_total": 16,
+      "live_fork": true,
+      "parallel_limit": 4,
+      "parent_and_source_unchanged": true,
+      "peak_children": 4,
+      "point": 4,
+      "prefix_matches": true,
+      "scripted_responses": true,
+      "wall_seconds": 14.73,
+      "verified_points_including_ends": 135
+    },
+    {
+      "agent": "codex",
+      "child_requests": 96,
+      "children": 32,
+      "control_passed": 0,
+      "control_total": 16,
+      "distinct_sessions": 33,
+      "hinted_passed": 16,
+      "hinted_total": 16,
+      "live_fork": true,
+      "parallel_limit": 4,
+      "parent_and_source_unchanged": true,
+      "peak_children": 4,
+      "point": 4,
+      "prefix_matches": true,
+      "scripted_responses": true,
+      "wall_seconds": 32.68,
+      "verified_points_including_ends": 135
+    }
+  ],
+  "nested": [
+    {
+      "agent": "claude",
+      "checks_passed": 7,
+      "child_pass": true,
+      "followup_pass": true,
+      "grandchild_pass": true,
+      "hint_visibility": [
+        true,
+        false,
+        false
+      ],
+      "native_fork": true,
+      "parent_pass": false,
+      "prefix_matches": true,
+      "requests_pytest": "16 passed, 1 skipped, 198 deselected in 0.15s",
+      "sibling_pass": false
+    },
+    {
+      "agent": "codex",
+      "checks_passed": 7,
+      "child_pass": true,
+      "followup_pass": true,
+      "grandchild_pass": true,
+      "hint_visibility": [
+        true,
+        false,
+        false
+      ],
+      "native_fork": true,
+      "parent_pass": false,
+      "prefix_matches": true,
+      "requests_pytest": "16 passed, 1 skipped, 198 deselected in 0.26s",
+      "sibling_pass": false
+    }
+  ],
+  "suite": {
+    "passed": 50,
+    "skipped": [
+      "physical Podman/Btrfs smoke test"
+    ],
+    "postgres": "16.2",
+    "queue": "32 submissions, repeated once, 32 unique IDs claimed by simulated workers"
+  }
+}

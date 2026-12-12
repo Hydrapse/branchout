@@ -1,0 +1,30 @@
+# Dependencies and development outputs
+.venv/
+deps/
+node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+# Runtime state, client settings and local configuration
+**/runs/
+**/clients/
+**/objects/
+**/batches/
+**/fixture-inputs/
+**/report.json
+**/summary.json
+**/grade.json
+**/events.jsonl
+*.log
+*.env
+.env*
+*.pem
+*.key
+*.sqlite*
+*.db
+.DS_Store
